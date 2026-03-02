@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Surat Cinta Digital</title>
+  <style>
+    /* 1. BAJU (CSS): Mengatur tampilan seluruh halaman */
+    body {
+      display: flex;
+      flex-direction: column; /* Biar isinya tumpuk ke bawah */
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      margin: 0;
+      background-color: #ffdde1; /* Warna pink muda lembut */
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+
+    /* 2. ANIMASI HATI: Bikin hatinya berdetak */
+    .hati {
+      font-size: 120px;
+      cursor: pointer;
+      animation: detak 0.8s infinite alternate;
+      filter: drop-shadow(0 0 10px rgba(255,0,0,0.3));
+    }
+
+    @keyframes detak {
+      from { transform: scale(1); }
+      to { transform: scale(1.2); }
+    }
+
+    /* 3. ANIMASI TEKS: Muncul pelan-pelan (Fade-In) */
+    .pesan {
+      margin-top: 20px;
+      font-size: 24px;
+      color: #d81b60;
+      font-weight: bold;
+      opacity: 0; /* Awalnya gak kelihatan */
+      animation: muncul 3s forwards; /* Muncul selama 3 detik */
+      animation-delay: 1s; /* Nunggu 1 detik baru mulai muncul */
+    }
+
+    @keyframes muncul {
+      to { opacity: 1; }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="hati">❤️</div>
+  <div class="pesan">I Love You to the Moon and Back! ✨</div>
+
+</body>
+</html>
